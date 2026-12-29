@@ -5,7 +5,7 @@ import Lottie from 'lottie-react';
 import code from '@site/static/lotties/code.json';
 import easy from '@site/static/lotties/easy.json';
 import focus from '@site/static/lotties/focus.json';
-import retries from '@site/static/lotties/retries.json';
+import fulcrum from '@site/static/lotties/fulcrum.json';
 
 import styles from './styles.module.css';
 
@@ -56,7 +56,7 @@ export default function HomepageFeatures(): ReactNode {
           />
           <Feature
             title={<Translate id="features.builtin.title">Backoff and graceful shutdown</Translate>}
-            lottie={retries}
+            lottie={fulcrum}
             description={
               <Translate id="features.builtin.description">
                 Slow down when things go wrong and stop cleanly on a signal. They are one line each.
