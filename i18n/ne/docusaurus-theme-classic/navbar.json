@@ -1,0 +1,30 @@
+{
+  "title": {
+    "message": "messaging-go",
+    "description": "The title in the navbar"
+  },
+  "logo.alt": {
+    "message": "messaging-go लोगो",
+    "description": "The alt text of navbar logo"
+  },
+  "item.label.Getting Started": {
+    "message": "सुरु गर्नुहोस्",
+    "description": "Navbar item with label Getting Started"
+  },
+  "item.label.Middlewares": {
+    "message": "मिडलवेयर",
+    "description": "Navbar item with label Middlewares"
+  },
+  "item.label.Integrations": {
+    "message": "इन्टिग्रेसन",
+    "description": "Navbar item with label Integrations"
+  },
+  "item.label.Examples": {
+    "message": "उदाहरणहरू",
+    "description": "Navbar item with label Examples"
+  },
+  "item.label.GitHub": {
+    "message": "GitHub",
+    "description": "Navbar item with label GitHub"
+  }
+}

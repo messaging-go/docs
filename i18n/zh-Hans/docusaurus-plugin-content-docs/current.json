@@ -1,0 +1,22 @@
+{
+  "sidebar.docsSidebar.category.Introduction": {
+    "message": "入门",
+    "description": "The label for category 'Introduction' in sidebar 'docsSidebar'"
+  },
+  "sidebar.docsSidebar.category.Core Features": {
+    "message": "核心功能",
+    "description": "The label for category 'Core Features' in sidebar 'docsSidebar'"
+  },
+  "sidebar.docsSidebar.category.Middlewares": {
+    "message": "中间件",
+    "description": "The label for category 'Middlewares' in sidebar 'docsSidebar'"
+  },
+  "sidebar.docsSidebar.category.Integrations": {
+    "message": "集成",
+    "description": "The label for category 'Integrations' in sidebar 'docsSidebar'"
+  },
+  "sidebar.docsSidebar.category.Examples": {
+    "message": "示例",
+    "description": "The label for category 'Examples' in sidebar 'docsSidebar'"
+  }
+}

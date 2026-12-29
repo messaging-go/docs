@@ -1,0 +1,22 @@
+{
+  "sidebar.docsSidebar.category.Introduction": {
+    "message": "परिचय",
+    "description": "The label for category 'Introduction' in sidebar 'docsSidebar'"
+  },
+  "sidebar.docsSidebar.category.Core Features": {
+    "message": "मुख्य सुविधाहरू",
+    "description": "The label for category 'Core Features' in sidebar 'docsSidebar'"
+  },
+  "sidebar.docsSidebar.category.Middlewares": {
+    "message": "मिडलवेयर",
+    "description": "The label for category 'Middlewares' in sidebar 'docsSidebar'"
+  },
+  "sidebar.docsSidebar.category.Integrations": {
+    "message": "इन्टिग्रेसन",
+    "description": "The label for category 'Integrations' in sidebar 'docsSidebar'"
+  },
+  "sidebar.docsSidebar.category.Examples": {
+    "message": "उदाहरणहरू",
+    "description": "The label for category 'Examples' in sidebar 'docsSidebar'"
+  }
+}

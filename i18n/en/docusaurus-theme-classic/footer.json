@@ -1,0 +1,42 @@
+{
+  "link.title.Docs": {
+    "message": "Docs",
+    "description": "The title of the footer links column with title=Docs in the footer"
+  },
+  "link.title.Repositories": {
+    "message": "Repositories",
+    "description": "The title of the footer links column with title=Repositories in the footer"
+  },
+  "link.item.label.Introduction": {
+    "message": "Introduction",
+    "description": "The label of footer link with label=Introduction linking to /introduction/getting-started"
+  },
+  "link.item.label.Core Features": {
+    "message": "Core Features",
+    "description": "The label of footer link with label=Core Features linking to /category/core-features"
+  },
+  "link.item.label.Middlewares": {
+    "message": "Middlewares",
+    "description": "The label of footer link with label=Middlewares linking to /middlewares/introduction"
+  },
+  "link.item.label.core": {
+    "message": "core",
+    "description": "The label of footer link with label=core linking to https://github.com/messaging-go/core"
+  },
+  "link.item.label.kafka": {
+    "message": "kafka",
+    "description": "The label of footer link with label=kafka linking to https://github.com/messaging-go/kafka"
+  },
+  "link.item.label.sqs": {
+    "message": "sqs",
+    "description": "The label of footer link with label=sqs linking to https://github.com/messaging-go/sqs"
+  },
+  "link.item.label.pubsub": {
+    "message": "pubsub",
+    "description": "The label of footer link with label=pubsub linking to https://github.com/messaging-go/pubsub"
+  },
+  "copyright": {
+    "message": "Copyright © 2026 messaging-go. Built with Docusaurus.",
+    "description": "The footer copyright"
+  }
+}
